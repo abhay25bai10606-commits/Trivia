@@ -1,5 +1,3 @@
-# statement.md
-
 ## Problem Statement
 Users often need a simple and lightweight quiz interface to practice questions and test their knowledge. Traditional quiz applications are either too complex or require installation of external dependencies. This project provides a minimal, easy-to-run trivia quiz game that runs directly on Python with a graphical interface.
 
