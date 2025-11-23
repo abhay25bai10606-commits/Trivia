@@ -1,5 +1,3 @@
-# **README.md**
-
 ## Trivia Quiz Game (Tkinter)
 
 A simple Python-based **Trivia Quiz Game** built using **Tkinter**.
